@@ -1,0 +1,14 @@
+outdir: "/home/ggalli/Documents/ERA5/SCRATCH"
+overwrite: False
+# 0.25° Pressure and Surface Level Data
+ERA5_url: "gs://gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3"
+short_names: 
+  - ["sp", "msl", "t2m", "u10", "v10", "d2m", "tcc", "tco3", "tclw"]
+latmin: 29.0
+latmax: 47.0
+lonmin: -13.5
+lonmax: 40.5
+start_date: "1979-01-01"
+#end_date = "2020-12-31"
+end_date: "1980-01-01"
+
