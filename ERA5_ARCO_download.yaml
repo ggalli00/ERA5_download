@@ -1,4 +1,4 @@
-outdir: "/home/ggalli/Documents/ERA5/SCRATCH"
+outdir: "/mnt/manila_01/ggalli/ERA5/"
 overwrite: False
 # 0.25° Pressure and Surface Level Data
 ERA5_url: "gs://gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3"
